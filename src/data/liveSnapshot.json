@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T23:05:18.096Z",
+  "generatedAt": "2026-12-29T23:06:20.685Z",
   "isoDate": "2026-12-30",
   "dateShort": "30 dic",
   "dateFull": "Miércoles 30 de diciembre de 2026",
-  "cutoff": "00:05 CET",
+  "cutoff": "00:06 CET",
   "sessionTag": "Preapertura Europa",
   "liveCount": 24,
   "totalTracked": 25,
@@ -304,7 +304,7 @@
         6290.6401,
         6296.88
       ],
-      "currency": "EUR",
+      "currency": "",
       "source": "Yahoo Finance",
       "asOf": "2026-12-29T17:00:00.000Z",
       "stale": false
@@ -431,7 +431,7 @@
       ],
       "currency": "USD",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-29T23:00:41.000Z",
+      "asOf": "2026-12-29T23:05:41.000Z",
       "stale": false
     },
     "dxy": {
@@ -456,11 +456,11 @@
       ],
       "currency": "USD",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-29T22:50:56.000Z",
+      "asOf": "2026-12-29T22:56:18.000Z",
       "stale": false
     },
     "usdjpy": {
-      "price": 162.72,
+      "price": 162.713,
       "prevClose": 161.907,
       "change24h": 0.5,
       "change30d": 2.2,
@@ -477,16 +477,16 @@
         161.609,
         161.809,
         161.907,
-        162.72
+        162.713
       ],
       "currency": "JPY",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-29T23:00:58.000Z",
+      "asOf": "2026-12-29T23:06:14.000Z",
       "stale": false
     },
     "btc": {
-      "price": 48076,
-      "change24h": -0.98,
+      "price": 48156,
+      "change24h": -0.9,
       "change30d": -19.15,
       "levelPosition": 22,
       "sparkline": [
@@ -502,11 +502,11 @@
         48097.1798
       ],
       "source": "CoinGecko",
-      "asOf": "2026-12-29T22:59:47.000Z",
+      "asOf": "2026-12-29T23:05:54.000Z",
       "stale": false
     },
     "eth": {
-      "price": 1536.5,
+      "price": 1538.65,
       "change24h": -1.18,
       "change30d": -6.41,
       "levelPosition": 17,
@@ -523,12 +523,12 @@
         1539.0646
       ],
       "source": "CoinGecko",
-      "asOf": "2026-12-29T22:59:47.000Z",
+      "asOf": "2026-12-29T23:05:54.000Z",
       "stale": false
     },
     "sol": {
-      "price": 59.37,
-      "change24h": -0.02,
+      "price": 59.49,
+      "change24h": 0.07,
       "change30d": -16.03,
       "levelPosition": 10,
       "sparkline": [
@@ -544,12 +544,12 @@
         59.3089
       ],
       "source": "CoinGecko",
-      "asOf": "2026-12-29T22:59:47.000Z",
+      "asOf": "2026-12-29T23:05:54.000Z",
       "stale": false
     },
     "bnb": {
-      "price": 456.93,
-      "change24h": -0.68,
+      "price": 457.57,
+      "change24h": -0.6,
       "change30d": -16.97,
       "levelPosition": 19,
       "sparkline": [
@@ -565,12 +565,12 @@
         458.173
       ],
       "source": "CoinGecko",
-      "asOf": "2026-12-29T22:59:47.000Z",
+      "asOf": "2026-12-29T23:05:54.000Z",
       "stale": false
     },
     "xrp": {
-      "price": 0.7502,
-      "change24h": -2.14,
+      "price": 0.751,
+      "change24h": -2.13,
       "change30d": -19.53,
       "levelPosition": 10,
       "sparkline": [
@@ -586,12 +586,12 @@
         0.7488
       ],
       "source": "CoinGecko",
-      "asOf": "2026-12-29T22:59:47.000Z",
+      "asOf": "2026-12-29T23:05:54.000Z",
       "stale": false
     },
     "btceth": {
-      "price": 31.2893,
-      "change24h": 0.73,
+      "price": 31.2976,
+      "change24h": 0.75,
       "change30d": 0,
       "levelPosition": 68,
       "sparkline": [
@@ -607,7 +607,7 @@
         31.2509
       ],
       "source": "CoinGecko (BTC/ETH)",
-      "asOf": "2026-12-29T23:05:18.096Z",
+      "asOf": "2026-12-29T23:06:20.685Z",
       "stale": false
     }
   },
