@@ -1,0 +1,36 @@
+name: Pulso Diario
+on:
+  schedule:
+    - cron: '30 6 * * *'       # ~07:30-08:30 CET
+    - cron: '30 13 * * 1-5'    # ~14:30 CET (preapertura EE. UU., L-V)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: pulso-diario
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - uses: actions/cache@v4
+        with:
+          path: data/last_good.json
+          key: pulso-lastgood-${{ github.run_id }}
+          restore-keys: pulso-lastgood-
+      - name: Descargar mercado, compilar, cifrar y verificar
+        run: npm run daily
+        env:
+          PULSO_PASSWORD: ${{ secrets.PULSO_PASSWORD }}
+      - name: Publicar (solo HTML cifrado + snapshot público)
+        run: |
+          git config user.name "pulso-bot"
+          git config user.email "pulso-bot@users.noreply.github.com"
+          git add docs/index.html src/data/liveSnapshot.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Pulso $(date -u +%F-%H%M)"
+            git push || (git pull --rebase && git push)
+          fi
