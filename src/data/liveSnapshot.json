@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-30T14:36:48.799Z",
+  "generatedAt": "2026-12-30T20:21:02.765Z",
   "isoDate": "2026-12-30",
   "dateShort": "30 dic",
   "dateFull": "Miércoles 30 de diciembre de 2026",
-  "cutoff": "15:36 CET",
+  "cutoff": "21:21 CET",
   "sessionTag": "Sesión EE. UU. abierta",
   "liveCount": 24,
   "totalTracked": 25,
   "warnings": [],
   "assets": {
     "us10y": {
-      "price": 5.08,
+      "price": 5.056,
       "prevClose": 5.064,
-      "change24h": 0.32,
-      "change30d": 2.92,
+      "change24h": -0.16,
+      "change30d": 2.43,
       "low52": 3.956,
       "high52": 5.364,
-      "levelPosition": 80,
+      "levelPosition": 78,
       "sparkline": [
         4.895,
         4.971,
@@ -27,21 +27,21 @@
         5.028,
         5.036,
         5.064,
-        5.08
+        5.056
       ],
       "currency": "USD",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T14:21:45.000Z",
+      "asOf": "2026-12-30T19:59:54.000Z",
       "stale": false
     },
     "brent": {
-      "price": 85.46,
+      "price": 84.39,
       "prevClose": 89.37,
-      "change24h": -4.38,
-      "change30d": -10.46,
-      "low52": 59.45,
+      "change24h": -5.57,
+      "change30d": -11.58,
+      "low52": 0,
       "high52": 126.1,
-      "levelPosition": 39,
+      "levelPosition": 67,
       "sparkline": [
         86.18,
         89.66,
@@ -52,21 +52,21 @@
         90.8,
         90.15,
         89.37,
-        85.46
+        84.39
       ],
       "currency": "USD",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T14:26:25.000Z",
+      "asOf": "2026-12-30T20:04:59.000Z",
       "stale": false
     },
     "wti": {
-      "price": 77.27,
+      "price": 76.35,
       "prevClose": 78.93,
-      "change24h": -2.1,
-      "change30d": -6.99,
-      "low52": 55.76,
+      "change24h": -3.27,
+      "change30d": -8.1,
+      "low52": 0,
       "high52": 119.48,
-      "levelPosition": 34,
+      "levelPosition": 64,
       "sparkline": [
         78.34,
         81.51,
@@ -77,21 +77,21 @@
         80.93,
         79.89,
         78.93,
-        77.27
+        76.35
       ],
       "currency": "USD",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T14:26:43.000Z",
+      "asOf": "2026-12-30T20:04:59.000Z",
       "stale": false
     },
     "ttf": {
-      "price": 63.7,
+      "price": 63.705,
       "prevClose": 64.014,
-      "change24h": -0.49,
+      "change24h": -0.48,
       "change30d": -23.43,
-      "low52": 27.15,
+      "low52": 0,
       "high52": 103.944,
-      "levelPosition": 48,
+      "levelPosition": 61,
       "sparkline": [
         67.001,
         69.794,
@@ -102,21 +102,21 @@
         63.84,
         66.748,
         64.014,
-        63.7
+        63.705
       ],
       "currency": "EUR",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T11:33:40.000Z",
+      "asOf": "2026-12-30T16:51:49.000Z",
       "stale": false
     },
     "xau": {
-      "price": 3555.3,
+      "price": 3532.4,
       "prevClose": 3564.2,
-      "change24h": -0.25,
-      "change30d": -2.32,
-      "low52": 3425.2,
+      "change24h": -0.89,
+      "change30d": -2.95,
+      "low52": 0,
       "high52": 5586.2002,
-      "levelPosition": 6,
+      "levelPosition": 63,
       "sparkline": [
         3638.8,
         3734.6001,
@@ -127,21 +127,21 @@
         3646.7,
         3603.1001,
         3564.2,
-        3555.3
+        3532.4
       ],
       "currency": "USD",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T14:26:45.000Z",
+      "asOf": "2026-12-30T20:04:50.000Z",
       "stale": false
     },
     "xag": {
-      "price": 41.355,
+      "price": 40.575,
       "prevClose": 41.133,
-      "change24h": 0.54,
-      "change30d": -4.2,
-      "low52": 40.052,
+      "change24h": -1.36,
+      "change30d": -6,
+      "low52": 0,
       "high52": 121.3,
-      "levelPosition": 2,
+      "levelPosition": 33,
       "sparkline": [
         41.381,
         43.322,
@@ -152,21 +152,21 @@
         42.424,
         41.553,
         41.133,
-        41.355
+        40.575
       ],
       "currency": "USD",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T14:26:45.000Z",
+      "asOf": "2026-12-30T20:04:30.000Z",
       "stale": false
     },
     "ndx": {
-      "price": 27777.52,
+      "price": 27509.803,
       "prevClose": 27755.7695,
-      "change24h": 0.08,
-      "change30d": 3.93,
+      "change24h": -0.89,
+      "change30d": 2.93,
       "low52": 22841.4199,
       "high52": 31361.3691,
-      "levelPosition": 58,
+      "levelPosition": 55,
       "sparkline": [
         26252.6797,
         27406.2891,
@@ -177,21 +177,21 @@
         28003.5098,
         27924.6309,
         27755.7695,
-        27777.52
+        27509.803
       ],
       "currency": "USD",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T14:36:44.000Z",
+      "asOf": "2026-12-30T20:21:03.000Z",
       "stale": false
     },
     "sp500": {
-      "price": 7393.2,
+      "price": 7322.06,
       "prevClose": 7393.3999,
-      "change24h": 0,
-      "change30d": 1.31,
+      "change24h": -0.96,
+      "change30d": 0.34,
       "low52": 6316.9102,
       "high52": 7844.52,
-      "levelPosition": 70,
+      "levelPosition": 66,
       "sparkline": [
         6974.0801,
         7196.6001,
@@ -202,21 +202,21 @@
         7430.9302,
         7418.9702,
         7393.3999,
-        7393.2
+        7322.06
       ],
       "currency": "USD",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T14:36:48.000Z",
+      "asOf": "2026-12-30T20:21:02.000Z",
       "stale": false
     },
     "dow": {
-      "price": 50464.35,
+      "price": 49946.22,
       "prevClose": 50455.9414,
-      "change24h": 0.02,
-      "change30d": -0.61,
+      "change24h": -1.01,
+      "change30d": -1.63,
       "low52": 45057.2813,
       "high52": 54744.3281,
-      "levelPosition": 56,
+      "levelPosition": 50,
       "sparkline": [
         47916.4219,
         48973.7891,
@@ -227,21 +227,21 @@
         50539.1484,
         50481.9219,
         50455.9414,
-        50464.35
+        49946.22
       ],
       "currency": "USD",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T14:36:48.000Z",
+      "asOf": "2026-12-30T20:21:03.000Z",
       "stale": false
     },
     "ionq": {
-      "price": 32.05,
+      "price": 34.475,
       "prevClose": 32.05,
-      "change24h": 0,
-      "change30d": 28.35,
+      "change24h": 7.57,
+      "change30d": 38.07,
       "low52": 20.28,
       "high52": 73.65,
-      "levelPosition": 22,
+      "levelPosition": 27,
       "sparkline": [
         29.97,
         33.05,
@@ -252,18 +252,18 @@
         31.02,
         29.57,
         32.05,
-        32.05
+        34.475
       ],
       "currency": "USD",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T14:36:48.000Z",
+      "asOf": "2026-12-30T20:21:01.000Z",
       "stale": false
     },
     "ibex": {
-      "price": 19561.3,
+      "price": 19568.1,
       "prevClose": 19551.8008,
-      "change24h": 0.05,
-      "change30d": 0.9,
+      "change24h": 0.08,
+      "change30d": 0.94,
       "low52": 16247.2998,
       "high52": 20356.5,
       "levelPosition": 81,
@@ -277,18 +277,18 @@
         19532.3008,
         19537.5996,
         19551.8008,
-        19561.3
+        19568.1
       ],
       "currency": "EUR",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T14:21:45.000Z",
+      "asOf": "2026-12-30T16:35:30.000Z",
       "stale": false
     },
     "stoxx50": {
-      "price": 6316.07,
+      "price": 6311.32,
       "prevClose": 6296.8799,
-      "change24h": 0.3,
-      "change30d": 5.01,
+      "change24h": 0.23,
+      "change30d": 4.93,
       "low52": 5376.8101,
       "high52": 6577.2002,
       "levelPosition": 78,
@@ -302,11 +302,11 @@
         6241.5,
         6290.6401,
         6296.8799,
-        6316.07
+        6311.32
       ],
       "currency": "EUR",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T14:21:45.000Z",
+      "asOf": "2026-12-30T17:00:00.000Z",
       "stale": false
     },
     "dax": {
@@ -331,13 +331,13 @@
       ],
       "currency": "EUR",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T14:21:48.000Z",
+      "asOf": "2026-12-30T17:00:00.000Z",
       "stale": false
     },
     "cac": {
-      "price": 8404.88,
+      "price": 8405.01,
       "prevClose": 8396.0898,
-      "change24h": 0.1,
+      "change24h": 0.11,
       "change30d": 3.05,
       "low52": 7505.27,
       "high52": 8755.0303,
@@ -352,21 +352,21 @@
         8382.2002,
         8401.1602,
         8396.0898,
-        8404.88
+        8405.01
       ],
       "currency": "EUR",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T14:21:45.000Z",
+      "asOf": "2026-12-30T17:05:02.000Z",
       "stale": false
     },
     "ftse100": {
-      "price": 10957.57,
+      "price": 10948.63,
       "prevClose": 10945.5,
-      "change24h": 0.11,
-      "change30d": 3.28,
+      "change24h": 0.03,
+      "change30d": 3.2,
       "low52": 9670.5,
       "high52": 11025.5996,
-      "levelPosition": 95,
+      "levelPosition": 94,
       "sparkline": [
         10604.9004,
         10496.5996,
@@ -377,18 +377,18 @@
         10907.4004,
         10938,
         10945.5,
-        10957.57
+        10948.63
       ],
       "currency": "GBP",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T14:21:48.000Z",
+      "asOf": "2026-12-30T16:35:30.000Z",
       "stale": false
     },
     "ftsemib": {
-      "price": 51668.17,
+      "price": 51683.41,
       "prevClose": 51583,
-      "change24h": 0.17,
-      "change30d": 6.84,
+      "change24h": 0.19,
+      "change30d": 6.87,
       "low52": 41616,
       "high52": 54042,
       "levelPosition": 81,
@@ -402,19 +402,19 @@
         51193,
         51397,
         51583,
-        51668.17
+        51683.41
       ],
       "currency": "EUR",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T14:21:46.000Z",
+      "asOf": "2026-12-30T16:35:29.000Z",
       "stale": false
     },
     "eurusd": {
-      "price": 1.0622,
+      "price": 1.0603,
       "prevClose": 1.0676,
-      "change24h": -0.5,
-      "change30d": -3.19,
-      "low52": 1.06,
+      "change24h": -0.68,
+      "change30d": -3.36,
+      "low52": 1.0599,
       "high52": 1.2024,
       "levelPosition": 2,
       "sparkline": [
@@ -427,18 +427,18 @@
         1.0675,
         1.0698,
         1.0676,
-        1.0622
+        1.0603
       ],
       "currency": "USD",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T14:36:45.000Z",
+      "asOf": "2026-12-30T20:20:43.000Z",
       "stale": false
     },
     "dxy": {
-      "price": 106.9,
+      "price": 106.947,
       "prevClose": 106.81,
-      "change24h": 0.08,
-      "change30d": 2.78,
+      "change24h": 0.13,
+      "change30d": 2.82,
       "low52": 95.55,
       "high52": 107.02,
       "levelPosition": 98,
@@ -452,21 +452,21 @@
         106.06,
         106.4,
         106.81,
-        106.9
+        106.947
       ],
       "currency": "USD",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T14:26:47.000Z",
+      "asOf": "2026-12-30T20:11:01.000Z",
       "stale": false
     },
     "usdjpy": {
-      "price": 162.251,
+      "price": 162.332,
       "prevClose": 162.583,
-      "change24h": -0.2,
-      "change30d": 1.86,
+      "change24h": -0.15,
+      "change30d": 1.92,
       "low52": 152.278,
       "high52": 163.979,
-      "levelPosition": 85,
+      "levelPosition": 86,
       "sparkline": [
         161.793,
         162.144,
@@ -477,137 +477,137 @@
         161.809,
         161.907,
         162.583,
-        162.251
+        162.332
       ],
       "currency": "JPY",
       "source": "Yahoo Finance",
-      "asOf": "2026-12-30T14:36:48.000Z",
+      "asOf": "2026-12-30T20:21:02.000Z",
       "stale": false
     },
     "btc": {
-      "price": 48877,
-      "change24h": 0.86,
-      "change30d": -18.21,
-      "levelPosition": 23,
+      "price": 48389,
+      "change24h": 0.98,
+      "change30d": -17.02,
+      "levelPosition": 22,
       "sparkline": [
-        46867.455,
-        48044.7267,
-        49348.905,
-        49778.4098,
-        49344.9246,
-        49748.2983,
-        48311.8978,
-        48988.8122,
-        48023.6471,
-        48638.5224
+        47046.1583,
+        48996.9216,
+        50045.6574,
+        48981.5401,
+        49198.2475,
+        49877.3396,
+        48176.7079,
+        49000.7072,
+        48039.5301,
+        48285.593
       ],
       "source": "CoinGecko",
-      "asOf": "2026-12-30T14:35:52.000Z",
+      "asOf": "2026-12-30T20:20:56.000Z",
       "stale": false
     },
     "eth": {
-      "price": 1584.7,
-      "change24h": 1.79,
-      "change30d": -4.81,
+      "price": 1564.14,
+      "change24h": 2.04,
+      "change30d": -4.29,
       "levelPosition": 18,
       "sparkline": [
-        1507.8331,
-        1566.0405,
-        1562.7764,
-        1586.0195,
-        1574.3637,
-        1591.6125,
-        1557.432,
-        1573.4641,
-        1533.1348,
-        1576.9773
+        1513.5849,
+        1573.959,
+        1593.0281,
+        1561.9108,
+        1572.8043,
+        1594.8367,
+        1533.8877,
+        1575.9874,
+        1536.5789,
+        1557.8342
       ],
       "source": "CoinGecko",
-      "asOf": "2026-12-30T14:35:52.000Z",
+      "asOf": "2026-12-30T20:20:56.000Z",
       "stale": false
     },
     "sol": {
-      "price": 60.47,
-      "change24h": 1.01,
-      "change30d": -15.46,
-      "levelPosition": 11,
+      "price": 58.91,
+      "change24h": -0.1,
+      "change30d": -16.59,
+      "levelPosition": 10,
       "sparkline": [
-        58.5487,
-        60.1565,
-        61.3408,
-        61.2093,
-        60.0054,
-        60.274,
-        59.2158,
-        60.0441,
-        59.085,
-        60.2912
+        59.3424,
+        61.0397,
+        62.0207,
+        59.9401,
+        59.9183,
+        60.5909,
+        58.5599,
+        60.0896,
+        59.3049,
+        58.6831
       ],
       "source": "CoinGecko",
-      "asOf": "2026-12-30T14:35:52.000Z",
+      "asOf": "2026-12-30T20:20:56.000Z",
       "stale": false
     },
     "bnb": {
-      "price": 459.57,
-      "change24h": -0.28,
-      "change30d": -16.69,
-      "levelPosition": 19,
+      "price": 455.65,
+      "change24h": -0.35,
+      "change30d": -16.94,
+      "levelPosition": 18,
       "sparkline": [
-        449.0008,
-        462.7644,
-        463.6405,
-        466.9052,
-        466.0089,
-        468.9534,
-        458.9387,
-        462.461,
-        456.8331,
-        460.3709
+        453.0431,
+        465.2064,
+        470.1761,
+        461.1335,
+        465.3184,
+        469.9117,
+        455.1344,
+        462.5833,
+        456.5512,
+        454.9669
       ],
       "source": "CoinGecko",
-      "asOf": "2026-12-30T14:35:52.000Z",
+      "asOf": "2026-12-30T20:20:56.000Z",
       "stale": false
     },
     "xrp": {
-      "price": 0.7556,
-      "change24h": 0.1,
-      "change30d": -19.89,
-      "levelPosition": 11,
+      "price": 0.7434,
+      "change24h": -0.67,
+      "change30d": -19.51,
+      "levelPosition": 10,
       "sparkline": [
-        0.7581,
-        0.7903,
-        0.8111,
-        0.8172,
-        0.8052,
-        0.8051,
-        0.7794,
-        0.7725,
-        0.7465,
-        0.7549
+        0.7702,
+        0.8113,
+        0.8202,
+        0.8037,
+        0.8031,
+        0.8018,
+        0.7674,
+        0.7669,
+        0.7498,
+        0.7424
       ],
       "source": "CoinGecko",
-      "asOf": "2026-12-30T14:35:52.000Z",
+      "asOf": "2026-12-30T20:20:56.000Z",
       "stale": false
     },
     "btceth": {
-      "price": 30.8431,
-      "change24h": -1.53,
+      "price": 30.9365,
+      "change24h": -1.05,
       "change30d": 0,
       "levelPosition": 68,
       "sparkline": [
-        31.0827,
-        30.6791,
-        31.5777,
-        31.3857,
-        31.3428,
-        31.2565,
-        31.0202,
-        31.1344,
-        31.3238,
-        30.8429
+        31.0826,
+        31.1297,
+        31.4154,
+        31.36,
+        31.2806,
+        31.2743,
+        31.4082,
+        31.0921,
+        31.264,
+        30.9953
       ],
       "source": "CoinGecko (BTC/ETH)",
-      "asOf": "2026-12-30T14:36:48.799Z",
+      "asOf": "2026-12-30T20:21:02.765Z",
       "stale": false
     }
   },
@@ -615,98 +615,110 @@
     {
       "name": "Grifols",
       "sector": "Farma",
-      "change24h": 1.43,
-      "delta": "+1,43%",
-      "up": true
-    },
-    {
-      "name": "Santander",
-      "sector": "Banca",
-      "change24h": 0.2,
-      "delta": "+0,20%",
-      "up": true
-    },
-    {
-      "name": "Iberdrola",
-      "sector": "Utilities",
-      "change24h": 0.13,
-      "delta": "+0,13%",
-      "up": true
-    },
-    {
-      "name": "Telefónica",
-      "sector": "Telecos",
-      "change24h": 0.13,
-      "delta": "+0,13%",
+      "change24h": 1.18,
+      "delta": "+1,18%",
       "up": true
     },
     {
       "name": "Repsol",
       "sector": "Energía",
-      "change24h": 0.1,
-      "delta": "+0,10%",
+      "change24h": 0.84,
+      "delta": "+0,84%",
       "up": true
     },
     {
-      "name": "BBVA",
-      "sector": "Banca",
-      "change24h": 0,
-      "delta": "0,00%",
+      "name": "Telefónica",
+      "sector": "Telecos",
+      "change24h": 0.56,
+      "delta": "+0,56%",
       "up": true
     },
     {
       "name": "Indra",
       "sector": "Defensa",
-      "change24h": -0.22,
-      "delta": "−0,22%",
-      "up": false
+      "change24h": 0.3,
+      "delta": "+0,30%",
+      "up": true
+    },
+    {
+      "name": "Santander",
+      "sector": "Banca",
+      "change24h": 0.22,
+      "delta": "+0,22%",
+      "up": true
+    },
+    {
+      "name": "BBVA",
+      "sector": "Banca",
+      "change24h": 0.14,
+      "delta": "+0,14%",
+      "up": true
+    },
+    {
+      "name": "Iberdrola",
+      "sector": "Utilities",
+      "change24h": 0,
+      "delta": "0,00%",
+      "up": true
     }
   ],
   "newsItems": [
     {
       "id": "rss-1",
-      "tier": "muy_probable",
-      "tierLabel": "Señal relevante",
-      "title": "Los fondos de inversión registran su peor año de captación de dinero desde 2020",
-      "detail": "Las suscripciones netas caen un 59% respecto a 2025, hasta los 13.305 millones de euros, aunque el sector encadena 14 ejercicios consecutivos de entradas de capital (Cinco Días)",
-      "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-30/los-fondos-de-inversion-registran-su-peor-ano-de-captacion-de-dinero-desde-2020.html",
-      "source": "Cinco Días",
-      "impactAssets": [
-        "eurusd"
-      ]
-    },
-    {
-      "id": "rss-2",
       "tier": "ruido_retail",
       "tierLabel": "Ruido / Opinión",
-      "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-      "detail": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives. (Cointelegraph)",
-      "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+      "detail": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security. (Cointelegraph)",
+      "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "impactAssets": [
         "ndx",
         "btc"
+      ]
+    },
+    {
+      "id": "rss-2",
+      "tier": "muy_probable",
+      "tierLabel": "Señal relevante",
+      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+      "detail": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers. (Cointelegraph)",
+      "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "impactAssets": [
+        "us10y"
       ]
     },
     {
       "id": "rss-3",
       "tier": "muy_probable",
       "tierLabel": "Señal relevante",
-      "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
-      "detail": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\". (BBC Business)",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
+      "title": "Las actas de la Reserva Federal revelan que la mayoría de gobernadores auguran más subidas de los tipos de interés en 2027",
+      "detail": "Algunos de los miembros de la Fed vislumbran aumentos más drásticos de las tasas para controlar la inflación pese a las presiones de Trump (Cinco Días)",
+      "url": "https://elpais.com/us/2026-12-30/las-actas-de-la-reserva-federal-revelan-que-la-mayoria-de-gobernadores-auguran-mas-subidas-de-los-tipos-de-interes-en-2027.html",
+      "source": "Cinco Días",
       "impactAssets": [
-        "ndx"
+        "us10y"
       ]
     },
     {
       "id": "rss-4",
+      "tier": "poco_probable",
+      "tierLabel": "Contexto secundario",
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "detail": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience. (BBC World)",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "impactAssets": [
+        "sp500"
+      ]
+    },
+    {
+      "id": "rss-5",
       "tier": "ruido_retail",
       "tierLabel": "Ruido / Opinión",
-      "title": "Here’s what happened in crypto today",
-      "detail": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. (Cointelegraph)",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "detail": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat. (Cointelegraph)",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "impactAssets": [
         "ndx",
@@ -714,38 +726,25 @@
       ]
     },
     {
-      "id": "rss-5",
-      "tier": "muy_probable",
-      "tierLabel": "Señal relevante",
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "detail": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out. (BBC World)",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "impactAssets": [
-        "ttf",
-        "ndx"
-      ]
-    },
-    {
       "id": "rss-6",
-      "tier": "ruido_retail",
-      "tierLabel": "Ruido / Opinión",
-      "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
-      "detail": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi. (Cointelegraph)",
-      "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
+      "tier": "poco_probable",
+      "tierLabel": "Contexto secundario",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "detail": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base. (BBC World)",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "impactAssets": [
         "ndx"
       ]
     },
     {
       "id": "rss-7",
-      "tier": "poco_probable",
-      "tierLabel": "Contexto secundario",
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "detail": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change. (BBC World)",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
+      "tier": "ruido_retail",
+      "tierLabel": "Ruido / Opinión",
+      "title": "Bittensor co-founder pledges to repay users after $39M hack",
+      "detail": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations. (Cointelegraph)",
+      "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
       "impactAssets": [
         "ndx"
       ]
