@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T20:57:03.513Z",
-  "isoDate": "2027-01-01",
-  "dateShort": "1 ene",
-  "dateFull": "Viernes 1 de enero de 2027",
-  "cutoff": "21:57 CET",
-  "sessionTag": "Sesión EE. UU. abierta",
+  "generatedAt": "2027-01-02T13:57:29.705Z",
+  "isoDate": "2027-01-02",
+  "dateShort": "2 ene",
+  "dateFull": "Sábado 2 de enero de 2027",
+  "cutoff": "14:57 CET",
+  "sessionTag": "Sesión UE · Preapertura EE. UU.",
   "liveCount": 24,
   "totalTracked": 25,
   "warnings": [],
@@ -410,11 +410,11 @@
       "stale": false
     },
     "eurusd": {
-      "price": 1.0552,
+      "price": 1.0544,
       "prevClose": 1.0597,
-      "change24h": -0.43,
-      "change30d": -3.04,
-      "low52": 1.0551,
+      "change24h": -0.5,
+      "change30d": -3.11,
+      "low52": 1.0544,
       "high52": 1.2024,
       "levelPosition": 2,
       "sparkline": [
@@ -427,11 +427,11 @@
         1.0676,
         1.0629,
         1.0597,
-        1.0552
+        1.0544
       ],
       "currency": "USD",
       "source": "Yahoo Finance",
-      "asOf": "2027-01-01T04:29:45.000Z",
+      "asOf": "2027-01-01T22:29:43.000Z",
       "stale": false
     },
     "dxy": {
@@ -481,133 +481,133 @@
       ],
       "currency": "JPY",
       "source": "Yahoo Finance",
-      "asOf": "2027-01-01T20:56:01.000Z",
+      "asOf": "2027-01-01T21:59:01.000Z",
       "stale": false
     },
     "btc": {
-      "price": 48736,
-      "change24h": -0.94,
-      "change30d": -17.37,
-      "levelPosition": 22,
+      "price": 46822,
+      "change24h": -5.4,
+      "change30d": -10.44,
+      "levelPosition": 21,
       "sparkline": [
-        49435.6074,
-        49300.7672,
-        49741.3971,
-        48567.8452,
-        48613.6274,
-        48164.4912,
-        48785.8672,
-        51364.8738,
-        49330.543,
-        48987.9633
+        49220.7543,
+        49572.8402,
+        48785.888,
+        48633.1633,
+        48335.4048,
+        48618.6618,
+        51093.6512,
+        49534.6407,
+        49103.7495,
+        47140.8191
       ],
       "source": "CoinGecko",
-      "asOf": "2027-01-01T20:56:56.000Z",
+      "asOf": "2027-01-02T13:56:54.000Z",
       "stale": false
     },
     "eth": {
-      "price": 1602.07,
-      "change24h": 1.1,
-      "change30d": -3.23,
-      "levelPosition": 18,
+      "price": 1522.69,
+      "change24h": -6.04,
+      "change30d": 0.37,
+      "levelPosition": 17,
       "sparkline": [
-        1576.0399,
-        1575.4105,
-        1598.3158,
-        1563.75,
-        1554.6614,
-        1542.1689,
-        1578.8375,
-        1652.5203,
-        1597.7703,
-        1613.0843
+        1572.5315,
+        1589.8402,
+        1564.526,
+        1554.0968,
+        1550.4081,
+        1572.2901,
+        1643.6855,
+        1605.2082,
+        1614.6488,
+        1530.9799
       ],
       "source": "CoinGecko",
-      "asOf": "2027-01-01T20:56:56.000Z",
+      "asOf": "2027-01-02T13:56:54.000Z",
       "stale": false
     },
     "sol": {
-      "price": 60.34,
-      "change24h": 1.67,
-      "change30d": -15.6,
-      "levelPosition": 11,
+      "price": 57.46,
+      "change24h": -5.72,
+      "change30d": -10.38,
+      "levelPosition": 10,
       "sparkline": [
-        60.9754,
-        60.0818,
-        60.461,
-        59.3512,
-        59.1985,
-        59.5303,
-        60.4084,
-        61.2748,
-        59.7508,
-        60.6473
+        59.9659,
+        60.2254,
+        59.3797,
+        59.2245,
+        59.7376,
+        60.1788,
+        61.1629,
+        60.0492,
+        60.7111,
+        57.6347
       ],
       "source": "CoinGecko",
-      "asOf": "2027-01-01T20:56:56.000Z",
+      "asOf": "2027-01-02T13:56:54.000Z",
       "stale": false
     },
     "bnb": {
-      "price": 461.56,
-      "change24h": 0.4,
-      "change30d": -17.66,
-      "levelPosition": 19,
+      "price": 446.58,
+      "change24h": -3.89,
+      "change30d": -12.39,
+      "levelPosition": 18,
       "sparkline": [
-        464.7736,
-        465.8443,
-        469.929,
-        460.5416,
-        459.9615,
-        458.1951,
-        461.3495,
-        477.8388,
-        463.0028,
-        463.2261
+        465.6276,
+        469.7627,
+        461.8386,
+        459.4333,
+        459.8881,
+        459.5679,
+        476.3109,
+        463.7213,
+        463.7724,
+        449.7102
       ],
       "source": "CoinGecko",
-      "asOf": "2027-01-01T20:56:56.000Z",
+      "asOf": "2027-01-02T13:56:54.000Z",
       "stale": false
     },
     "xrp": {
-      "price": 0.7459,
-      "change24h": 0.87,
-      "change30d": -19.51,
+      "price": 0.7205,
+      "change24h": -4.03,
+      "change30d": -17.18,
       "levelPosition": 10,
       "sparkline": [
-        0.8147,
-        0.8046,
-        0.8074,
-        0.7823,
-        0.7648,
-        0.7504,
-        0.7572,
-        0.7681,
-        0.7392,
-        0.7503
+        0.8032,
+        0.8063,
+        0.7837,
+        0.764,
+        0.754,
+        0.755,
+        0.7692,
+        0.7414,
+        0.7503,
+        0.721
       ],
       "source": "CoinGecko",
-      "asOf": "2027-01-01T20:56:56.000Z",
+      "asOf": "2027-01-02T13:56:54.000Z",
       "stale": false
     },
     "btceth": {
-      "price": 30.4206,
-      "change24h": -1.47,
+      "price": 30.7495,
+      "change24h": 1.11,
       "change30d": 0,
       "levelPosition": 68,
       "sparkline": [
-        31.367,
-        31.2939,
-        31.1211,
-        31.0586,
-        31.2696,
-        31.2317,
-        30.8999,
-        31.0827,
-        30.8746,
-        30.3691
+        31.3003,
+        31.181,
+        31.1825,
+        31.2935,
+        31.1759,
+        30.9222,
+        31.0848,
+        30.8587,
+        30.4114,
+        30.7913
       ],
       "source": "CoinGecko (BTC/ETH)",
-      "asOf": "2027-01-01T20:57:03.513Z",
+      "asOf": "2027-01-02T13:57:29.705Z",
       "stale": false
     }
   },
@@ -667,10 +667,10 @@
       "id": "rss-1",
       "tier": "muy_probable",
       "tierLabel": "Señal relevante",
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "detail": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country. (BBC World)",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
+      "title": "Última hora del ataque de EE UU e Israel contra Irán, en directo | Irán responde a los ataques de EE UU e Israel con el lanzamiento de misiles en Oriente Próximo",
+      "detail": "Medios israelíes dan por muerto en los ataques al líder supremo iraní, Mojtaba Jameneí, e Irán lo niega | La UE insta “a todas las partes a actuar con moderación y romper el ciclo de violencia” | Al menos 97 muertos en los ataques de EEUU e (Cinco Días)",
+      "url": "https://elpais.com/internacional/2027-01-02/ultima-hora-del-ataque-de-ee-uu-e-israel-contra-iran-en-directo.html",
+      "source": "Cinco Días",
       "impactAssets": [
         "brent",
         "ndx"
@@ -678,75 +678,78 @@
     },
     {
       "id": "rss-2",
-      "tier": "poco_probable",
-      "tierLabel": "Contexto secundario",
-      "title": "Truck explosion in New York City injures eight people",
-      "detail": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday. (BBC World)",
-      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "impactAssets": [
-        "sp500"
-      ]
-    },
-    {
-      "id": "rss-3",
-      "tier": "poco_probable",
-      "tierLabel": "Contexto secundario",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "detail": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule. (BBC World)",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
+      "tier": "ruido_retail",
+      "tierLabel": "Ruido / Opinión",
+      "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+      "detail": "Washington’s attorney general said the ruling shows that Kalshi must take Washington’s laws seriously. (Cointelegraph)",
+      "url": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
       "impactAssets": [
         "ndx"
       ]
     },
     {
-      "id": "rss-4",
-      "tier": "poco_probable",
-      "tierLabel": "Contexto secundario",
-      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
-      "detail": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky. (BBC World)",
-      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "id": "rss-3",
+      "tier": "muy_probable",
+      "tierLabel": "Señal relevante",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "detail": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition. (BBC World)",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "impactAssets": [
-        "sp500"
+        "brent"
+      ]
+    },
+    {
+      "id": "rss-4",
+      "tier": "muy_probable",
+      "tierLabel": "Señal relevante",
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "detail": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict? (BBC World)",
+      "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "impactAssets": [
+        "brent",
+        "ndx"
       ]
     },
     {
       "id": "rss-5",
-      "tier": "poco_probable",
-      "tierLabel": "Contexto secundario",
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-      "detail": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use. (BBC World)",
-      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
+      "tier": "muy_probable",
+      "tierLabel": "Señal relevante",
+      "title": "Middle East conflict could tip world closer to recession, economist warns",
+      "detail": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says. (BBC Business)",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
       "impactAssets": [
+        "brent",
+        "ttf",
         "ndx"
       ]
     },
     {
       "id": "rss-6",
-      "tier": "poco_probable",
-      "tierLabel": "Contexto secundario",
-      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-      "detail": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked. (BBC World)",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
+      "tier": "ruido_retail",
+      "tierLabel": "Ruido / Opinión",
+      "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+      "detail": "Security firm said Coinbase’s Christmas Day hack was December’s biggest case at about $80 million, though the company put the loss higher. (Cointelegraph)",
+      "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
       "impactAssets": [
-        "sp500"
+        "ndx",
+        "btc"
       ]
     },
     {
       "id": "rss-7",
-      "tier": "muy_probable",
-      "tierLabel": "Señal relevante",
-      "title": "Where crypto’s biggest predictions went wrong in 2026",
-      "detail": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts. (Cointelegraph)",
-      "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "tier": "ruido_retail",
+      "tierLabel": "Ruido / Opinión",
+      "title": "China proposes AI law requiring companies to keep systems under control",
+      "detail": "The proposed framework combines safety duties with support for AI development. (Cointelegraph)",
+      "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "impactAssets": [
-        "us10y",
-        "btc"
+        "ndx"
       ]
     }
   ]
